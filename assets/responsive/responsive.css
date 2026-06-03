@@ -1,0 +1,420 @@
+@media screen and (max-width:576px){
+    .contanier{
+    width: 99%;
+    margin: auto;
+    }
+    /* navber */
+    #nav-section .navber{
+    padding: 5px 10px;
+    }
+    #nav-section .navber ul li{
+    visibility: hidden;
+    }
+    #nav-section .navber .dropdown a{
+    margin-right: 10px;
+    }
+    /* #hero-section */
+    #hero-section .hero{
+    flex-direction: column;
+    }
+    #hero-section .hero .hero-left h1{
+    width: 100%;
+    }
+    #hero-section .hero .hero-left{
+    width: 100%;
+    margin-top: 45px;
+    }
+    #hero-section .hero .hero-right{
+    width: 100%;
+    margin-top: 20px;
+    }
+    /* #logu-section */
+    #logu-section .logu {
+    flex-direction: column;
+    gap: 10px;
+    }
+    #logu-section .logu .logu-png{
+    flex-direction: column;
+    columns: 1fr 1fr ;
+    gap: 20px;
+    }
+    #problem-section .problem-bottom {
+    flex-direction: column;
+    }
+    #problem-section .problem-bottom .problem-box p{
+    margin: 10px auto;
+    }
+    /* #solution-section */
+    #solution-section .solution{
+    flex-direction: column;
+    }
+    #solution-section .solution .solution-left{
+    width: 100%;
+    }
+    #solution-section .solution .solution-right{
+    width: 100%;
+    }
+    #solution-section .solution .solution-right img{
+    width: 100%;
+    }
+    /* #cloud-section */
+    #cloud-section .cloud-bottom{
+    flex-direction: column;
+    }
+    #cloud-section .cloud-bottom .cloud-left{
+    width: 100%;
+    }
+    #cloud-section .cloud-bottom .cloud-right{
+    width: 100%;
+    margin-top: 40px;
+    }
+    /* #automation-section */
+    #automation-section .automation {
+    flex-direction: column;
+    }
+    #automation-section .automation .automation-left {
+    width: 100%;
+    }
+    #automation-section .automation .automation-right {
+    width: 100%;
+    }
+    #cases-section .cases-bottom{
+    flex-direction: column;
+    align-items: last baseline;
+    margin-top: 20px;
+    }
+    #teamwork-section .team{
+    flex-direction: column;
+    }
+    #teamwork-section .team .team-left{
+    width: 100%;
+    }
+    #teamwork-section .team .team-right{
+    width: 100%;
+    }
+    #teamwork-section .team a{
+    display: block;
+    text-align: center;
+    margin-left: 0;
+    }
+    /* #faqs-section */
+    #faqs-section .faqs{
+    width: 100%;
+    }
+    /* Blog */
+    #blog-section .blog .blog-bottom{
+    flex-direction: column;
+    margin-top: 20px;
+    }
+    #blog-section .blog .blog-bottom .blog-box{
+    width: 100%;
+    }
+    /* #spread-section */
+    #spread-section .spread{
+    border: none;
+    width: 100%;
+    padding: 0;
+    margin: auto;
+    }
+    #spread-section .spread .spread-top{
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    }
+    #spread-section .spread .spread-top p{
+    width: 100%;
+    padding: 0;
+    margin: 0 0 50px 0;
+    }
+     #spread-section .spread .spread-top a{
+    width: 100%;
+    margin: 0;
+    }
+    /* footer-section */
+    #footer-section .footer .footer-top{
+    flex-direction: column;
+    }
+    #footer-section .footer .footer-top .footer-right {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    }
+    #footer-section .footer .footer-bottom{
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    }
+    #footer-section .footer .footer-bottom  .footer-policy{
+    border-top: 1px solid gray;
+    }
+
+}
+
+/* tablet-size */
+
+@media screen and (max-width:768px){
+    .contanier{
+    width: 99%;
+    margin: auto;
+    }
+    /* navber */
+    #nav-section .navber ul li{
+    align-items: center;
+    justify-content: center;
+    }
+    #nav-section .navber .dropdown a{
+    margin-right: 10px;
+    }
+    /* #hero-section */
+    #hero-section .hero{
+    flex-direction: column;
+    }
+    #hero-section .hero .hero-left h1{
+    width: 100%;
+    }
+    #hero-section .hero .hero-left{
+    width: 100%;
+    margin-top: 45px;
+    }
+    #hero-section .hero .hero-right{
+    width: 100%;
+    margin-top: 20px;
+    }
+    /* #logu-section */
+    #logu-section .logu {
+    
+    gap: 10px;
+    }
+    #logu-section .logu .logu-png{
+    display: flex;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    }
+    #problem-section .problem-bottom {
+    flex-direction: column;
+    }
+    #problem-section .problem-bottom .problem-box p{
+    margin: 10px auto;
+    }
+    /* #solution-section */
+    #solution-section .solution{
+    flex-direction: column;
+    }
+    #solution-section .solution .solution-left{
+    width: 100%;
+    }
+    #solution-section .solution .solution-right{
+    width: 100%;
+    }
+    #solution-section .solution .solution-right img{
+    width: 100%;
+    }
+    /* #cloud-section */
+    #cloud-section .cloud-bottom{
+    flex-direction: column;
+    }
+    #cloud-section .cloud-bottom .cloud-left{
+    width: 100%;
+    }
+    #cloud-section .cloud-bottom .cloud-right{
+    width: 100%;
+    margin-top: 40px;
+    }
+    /* #automation-section */
+    #automation-section .automation {
+    flex-direction: column;
+    }
+    #automation-section .automation .automation-left {
+    width: 100%;
+    }
+    #automation-section .automation .automation-right {
+    width: 100%;
+    }
+    #cases-section .cases-bottom{
+    flex-direction: column;
+    align-items: last baseline;
+    margin-top: 20px;
+    }
+    #teamwork-section .team{
+    flex-direction: column;
+    }
+    #teamwork-section .team .team-left{
+    width: 100%;
+    }
+    #teamwork-section .team .team-right{
+    width: 100%;
+    }
+    #teamwork-section .team a{
+    display: block;
+    text-align: center;
+    margin-left: 0;
+    }
+    /* #faqs-section */
+    #faqs-section .faqs{
+    width: 100%;
+    }
+    /* Blog */
+    #blog-section .blog .blog-bottom{
+    flex-direction: column;
+    margin-top: 20px;
+    }
+    #blog-section .blog .blog-bottom .blog-box{
+    width: 100%;
+    }
+    /* #spread-section */
+    #spread-section .spread{
+    border: none;
+    width: 100%;
+    }
+    #spread-section .spread .spread-top{
+    width: 100%;
+    margin: auto;
+    }
+    #spread-section .spread .spread-top p{
+    width: 100%;
+    }
+    /* footer-section */
+    #footer-section .footer .footer-top{
+    flex-direction: column;
+    }
+    #footer-section .footer .footer-top .footer-right {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    }
+    #footer-section .footer .footer-bottom{
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    }
+    #footer-section .footer .footer-bottom  .footer-policy{
+    border-top: 1px solid gray;
+    }
+
+}
+
+/* Laptop-size */
+@media screen and (max-width:992px){
+    .contanier{
+    width: 90%;
+    margin: auto;
+    }
+    /* navber */
+    #nav-section .navber .dropdown a{
+    margin-right: 10px;
+    }
+    /* #hero-section */
+    #hero-section .hero{
+    flex-direction: column;
+    }
+    #hero-section .hero .hero-left h1{
+    width: 100%;
+    }
+    #hero-section .hero .hero-left{
+    width: 100%;
+    margin-top: 45px;
+    }
+    #hero-section .hero .hero-right{
+    width: 100%;
+    margin-top: 20px;
+    }
+    /* #logu-section */
+    #logu-section .logu {
+    flex-direction: column;
+    gap: 10px;
+    }
+    #logu-section .logu .logu-png{
+    display: flex;
+    gap: 20px;
+    }
+    /* .problem-bottom */
+    #problem-section .problem-bottom {
+    display: flex;
+    gap: 10px;
+    }
+    /* #solution-section */
+    #solution-section .solution{
+    display: flex;
+    }
+    #solution-section .solution .solution-left{
+    width: 100%;
+    }
+    #solution-section .solution .solution-right{
+    width: 100%;
+    }
+    #solution-section .solution .solution-right img{
+    width: 100%;
+    }
+    /* #cloud-section */
+    #cloud-section .cloud-bottom{
+    display: flex;
+    }
+    #cloud-section .cloud-bottom .cloud-left{
+    width: 100%;
+    }
+    #cloud-section .cloud-bottom .cloud-right{
+    width: 100%;
+    margin-top: 40px;
+    }
+    /* #automation-section */
+    #automation-section .automation {
+    display: flex;
+    }
+    #automation-section .automation .automation-left {
+    width: 100%;
+    }
+    #automation-section .automation .automation-right {
+    width: 100%;
+    }
+    #cases-section .cases-bottom{
+    flex-direction: column;
+    grid-template-columns: 1fr 1fr 1fr;
+    }
+    /* #teamwork-section */
+
+    #teamwork-section .team{
+    display: flex;
+    }
+    #teamwork-section .team .team-left{
+    width: 100%;
+    }
+    #teamwork-section .team .team-right{
+    width: 100%;
+    }
+    #teamwork-section .team a{
+    text-align: center;
+    gap: 10px;
+    }
+    /* #faqs-section */
+    #faqs-section .faqs{
+    width: 100%;
+    }
+    /* Blog */
+    #blog-section .blog .blog-bottom{
+    display: flex;
+    margin-top: 20px;
+    }
+    #blog-section .blog .blog-bottom .blog-box{
+    width: 100%;
+    }
+    /* #spread-section */
+    #spread-section .spread{
+    width: 80%;
+    }
+    #spread-section .spread .spread-top{
+    width: 50%;
+    }
+    #spread-section .spread .spread-top p{
+    width: 100%;
+    }
+    /* footer-section */
+    #footer-section .footer .footer-top{
+    display: flex;
+    }
+    #footer-section .footer .footer-top .footer-right {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    }
+
+}
